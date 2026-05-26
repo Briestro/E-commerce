@@ -1,0 +1,320 @@
+/* GLOBAL STYLES & VARIABLES */
+:root {
+    --primary-dark: #1a1a1a;
+    --accent-color: #ff5e3a;
+    --light-bg: #f8f9fa;
+    --text-muted: #6c757d;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--primary-dark);
+    background-color: #ffffff;
+}
+
+/* NAVBAR  */
+.custom-navbar {
+    background-color: #ffffff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    padding: 15px 0;
+    transition: all 0.3s ease;
+}
+
+/* Brand Logo Styling */
+.brand-logo {
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: var(--primary-dark) !important;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.brand-logo span {
+    color: var(--accent-color);
+}
+
+/* Nav Links */
+.custom-navbar .nav-link {
+    color: var(--primary-dark);
+    font-weight: 500;
+    margin: 0 10px;
+    transition: color 0.3s ease;
+}
+
+.custom-navbar .nav-link:hover,
+.custom-navbar .nav-link.active {
+    color: var(--accent-color) !important;
+}
+
+/* Custom Cart Button */
+.custom-nav-btn {
+    background-color: var(--primary-dark);
+    border-radius: 30px;
+    font-size: 0.9rem;
+    transition: background-color 0.3s ease;
+}
+
+.custom-nav-btn:hover {
+    background-color: var(--accent-color);
+}
+
+/* Custom Mobile Toggler Outline */
+.custom-toggler {
+    border-color: transparent;
+}
+.custom-toggler:focus {
+    box-shadow: none;
+}
+
+
+/*HERO SECTION */
+
+#hero {
+    min-height: calc(100vh - 76px); /* Fills the viewport minus navbar height */
+    background-color: var(--light-bg);
+    padding: 60px 0;
+}
+
+.hero-heading {
+    color: var(--primary-dark);
+    line-height: 1.2;
+}
+
+.hero-heading span {
+    color: var(--accent-color);
+}
+
+.hero-subtext {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+}
+
+.custom-hero-btn {
+    background-color: var(--primary-dark);
+    border: 1px solid var(--primary-dark);
+    padding: 12px 30px;
+    font-size: 1rem;
+    font-weight: 500;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.custom-hero-btn:hover {
+    background-color: var(--accent-color);
+    border-color: var(--accent-color);
+}
+
+.custom-hero-btn-outline {
+    border: 1px solid var(--primary-dark);
+    padding: 12px 30px;
+    font-size: 1rem;
+    font-weight: 500;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.custom-hero-btn-outline:hover {
+    background-color: var(--primary-dark);
+    color: #ffffff;
+}
+
+/* Right Column: Stylized Minimal Visual Card Box */
+.hero-image-placeholder {
+    background: linear-gradient(145deg, #e6e6e6, #ffffff);
+    height: 450px;
+    border-radius: 12px;
+    box-shadow: 20px 20px 60px #d9d9d9, -20px -20px 60px #ffffff;
+    border-left: 4px solid var(--accent-color);
+}
+
+.hero-image-placeholder h3 {
+    letter-spacing: 4px;
+    color: var(--primary-dark);
+}
+
+/*carousel*/
+/* ==========================================
+   CAROUSEL OVERRIDES & SLIDES
+   ========================================== */
+.custom-carousel {
+    overflow: hidden;
+}
+
+/* Fixes consistent container sizing on desktop and mobile layout frames */
+.carousel-slide-bg {
+    height: 450px;
+    padding: 30px;
+    position: relative;
+    transition: transform 0.6s ease-in-out;
+}
+
+/* Smooth color gradients matching our core palette rules */
+.color-slide-1 {
+    background: linear-gradient(135deg, #1a1a1a 0%, #333333 100%);
+    border-left: 5px solid var(--accent-color);
+}
+
+.color-slide-2 {
+    background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);
+    border-left: 5px solid #3498db;
+}
+
+.color-slide-3 {
+    background: linear-gradient(135deg, #2d3436 0%, #636e72 100%);
+    border-left: 5px solid #00cec9;
+}
+
+/* Text styling adjustments inside the slide elements */
+.slide-content h2 {
+    font-size: 2.2rem;
+    letter-spacing: 2px;
+    margin-top: 5px;
+}
+
+.slide-content p {
+    font-size: 1.05rem;
+    letter-spacing: 1px;
+}
+
+/* Responsive adjustments for smaller screen break-points */
+@media (max-width: 768px) {
+    .carousel-slide-bg {
+        height: 350px;
+    }
+    .slide-content h2 {
+        font-size: 1.6rem;
+    }
+}
+
+/*HEADING*/
+/* PRODUCTS SECTION */
+.section-heading {
+    font-size: 2rem;
+    color: var(--primary-dark);
+}
+
+.section-heading span {
+    color: var(--accent-color);
+}
+
+.product-card {
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12) !important;
+}
+
+.product-img-placeholder {
+    background: linear-gradient(145deg, #e6e6e6, #f5f5f5);
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 3px solid var(--accent-color);
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+}
+
+.product-title {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: var(--primary-dark);
+}
+
+.product-price {
+    color: var(--accent-color);
+    font-weight: 700;
+    font-size: 1rem;
+    margin-bottom: 0;
+}
+
+.product-btn {
+    background-color: var(--primary-dark);
+    border: none;
+    border-radius: 4px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+.product-btn:hover {
+    background-color: var(--accent-color);
+}
+
+@media (max-width: 576px) {
+    .product-img-placeholder {
+        height: 150px;
+    }
+}
+
+
+/* FOOTER */
+.custom-footer {
+    background-color: var(--primary-dark);
+    color: #cccccc;
+    padding: 60px 0 30px;
+    margin-top: 60px;
+}
+
+.footer-tagline {
+    color: #aaaaaa;
+    font-size: 0.9rem;
+    line-height: 1.7;
+    max-width: 280px;
+}
+
+.footer-heading {
+    color: #ffffff;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-size: 0.8rem;
+    margin-bottom: 16px;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: #aaaaaa;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: var(--accent-color);
+}
+
+.footer-divider {
+    border-color: rgba(255, 255, 255, 0.1);
+    margin: 40px 0 20px;
+}
+
+.footer-bottom {
+    font-size: 0.85rem;
+    color: #777777;
+}
+
+.footer-policy-link {
+    color: #777777;
+    text-decoration: none;
+    font-size: 0.85rem;
+    transition: color 0.3s ease;
+}
+
+.footer-policy-link:hover {
+    color: var(--accent-color);
+}
